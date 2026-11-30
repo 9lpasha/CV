@@ -86,8 +86,8 @@ export const Cube = ({
   const t = translations[lang];
   const timePerformance = useMemo(() => getTimePerformance(2020, 9), []);
   const timePerformance1 = useMemo(() => getTimePerformance(2020, 9, 2021, 6), []);
-  const timePerformance2 = useMemo(() => getTimePerformance(2021, 6, 2023, 2), []);
-  const timePerformance3 = useMemo(() => getTimePerformance(2023, 2, 2023, 12), []);
+  const timePerformance2 = useMemo(() => getTimePerformance(2021, 6, 2022, 2), []);
+  const timePerformance3 = useMemo(() => getTimePerformance(2022, 2, 2023, 12), []);
   const timePerformance4 = useMemo(() => getTimePerformance(2023, 12), []);
 
   const jobs = t.jobs;
@@ -206,9 +206,12 @@ export const Cube = ({
                   <Col style={{ width: "100%" }}>
                     <Card title={t.about} bordered={false} hoverable>
                       <div className="edu_flex">
-                        <div className="edu_name2 common-text" dangerouslySetInnerHTML={{
+                        <div
+                          className="edu_name2 common-text"
+                          dangerouslySetInnerHTML={{
                             __html: t.aboutText.replace("{years}", formatExperienceYears(timePerformance.years, lang)),
-                          }} />
+                          }}
+                        />
                       </div>
                     </Card>
                   </Col>
@@ -296,7 +299,7 @@ export const Cube = ({
                             {
                               label: (
                                 <div>
-                                  <b>02.2023 - 12.2023</b>
+                                  <b>02.2022 - 12.2023</b>
                                   <div>{formatDuration(timePerformance3, lang)}</div>
                                 </div>
                               ),
@@ -305,15 +308,33 @@ export const Cube = ({
                                   <h2 className="mb10">
                                     <b>{jobs[1].company}</b>
                                     <br />
-                                    <a target="_blank" href="https://happydesk.ru/" rel="noreferrer">
+                                    <a href="https://dressie.ai/" target="_blank" rel="noreferrer">
                                       {jobs[1].project1}
-                                    </a>{" "}
+                                    </a>
                                     <br />
                                     {jobs[1].project1Description}
                                   </h2>
+                                  <div className="common-text">
+                                    <b>{t.whatDid}:</b>
+                                    <ul className="dressie-tasks">
+                                      {jobs[1].project1Tasks.map((task) => (
+                                        <li key={task} dangerouslySetInnerHTML={{ __html: task }} />
+                                      ))}
+                                    </ul>
+                                    <br />
+                                    <b>{t.stack}:</b> {jobs[1].project1Stack}
+                                  </div>
+                                  <h2 className="mb10">
+                                    <br />
+                                    <a target="_blank" href="https://happydesk.ru/" rel="noreferrer">
+                                      {jobs[1].project2}
+                                    </a>
+                                    <br />
+                                    {jobs[1].project2Description}
+                                  </h2>
                                   <span className="common-text">
                                     <b>{t.whatDid}:</b> <br />
-                                    {jobs[1].project1Tasks.map((task, i) => (
+                                    {jobs[1].project2Tasks.map((task, i) => (
                                       <span key={i} dangerouslySetInnerHTML={{ __html: `- ${task}<br />` }} />
                                     ))}
                                     <br />
@@ -325,7 +346,7 @@ export const Cube = ({
                             {
                               label: (
                                 <div>
-                                  <b>06.2021 - 02.2023</b>
+                                  <b>06.2021 - 02.2022</b>
                                   <div>{formatDuration(timePerformance2, lang)}</div>
                                 </div>
                               ),
@@ -379,37 +400,6 @@ export const Cube = ({
                             },
                           ]}
                         />
-                      </div>
-                      <br />
-
-                      <div className="performance_flex">
-                        <div className="performance_basic">
-                          {t.otherProjects} <br />
-                          <span className="common-text mt10">
-                            &nbsp;&nbsp;&nbsp;- {t.dressieWidget}&nbsp;
-                            <a href="https://dressie.ai/" target="_blank" rel="noreferrer">
-                              Dressie.ai
-                            </a>
-                          </span>
-                          <br />
-                          <span className="common-text mt10">
-                            &nbsp;&nbsp;&nbsp;- {t.visualProgramming}&nbsp;
-                            <a target="_blank" href="https://github.com/9lpasha/web-pilot" rel="noreferrer">
-                              {t.link}
-                            </a>
-                            <br />
-                          </span>
-                          <span className="common-text mt10">
-                            &nbsp;&nbsp;&nbsp;- {t.taskmanLib}&nbsp;
-                            <a target="_blank" href="https://github.com/9lpasha/taskman-lib" rel="noreferrer">
-                              {t.link}
-                            </a>
-                          </span>
-                          <br />
-                          <span className="common-text mt10">&nbsp;&nbsp;&nbsp;- {t.reactNativeApp}</span>
-                          <br />
-                          <br />
-                        </div>
                       </div>
                     </Card>
                   </Col>

@@ -173,15 +173,13 @@ body > div {
   display: flex;
 }
 
-.performance_basic {
-  font-size: 15px;
-  line-height: 18px;
-  font-weight: 600;
+.dressie-tasks {
+  margin: 0;
+  padding-inline-start: 1em;
 }
 
-.performance_basic > div {
-  font-size: 25px;
-  margin-bottom: 10px;
+.dressie-tasks li {
+  list-style-type: "- ";
 }
 
 .edu {

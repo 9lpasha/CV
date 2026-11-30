@@ -87,14 +87,6 @@ skills и субагентов. Агенты берут на себя рутин
       },
     ],
 
-    otherProjects: "- Другие проекты:",
-    dressieWidget:
-      "Виджет для Dressie.ai: встраивается в любое веб-приложение через <script />, настраивается, есть несколько вариантов дизайна и функциональности",
-    visualProgramming:
-      "Сервис для создания веб-приложений с помощью визуального программирования (canvas + генерация кода)",
-    taskmanLib: "Библиотека для выполнения задач в браузере с заданным приоритетом",
-    reactNativeApp: "Мобильное приложение на React Native для бизнеса: онлайн-карта объектов, аренда и логистика",
-
     ownProduct: "Собственный продукт",
     vibeemStatus: "бета",
     vibeemDescription: "Интерактивные 3D-пространства с lo-fi музыкой для фокуса и отдыха",
@@ -131,9 +123,19 @@ skills и субагентов. Агенты берут на себя рутин
       },
       {
         company: "ISS",
-        project1: "HappyDesk",
-        project1Description: "Helpdesk-система для поддержки клиентов и сотрудников.",
+        project1: "Dressie.ai",
+        project1Description: "Виджет для онлайн-примерки одежды (B2B, B2C)",
         project1Tasks: [
+          "разработал <b>веб-виджет для ИИ-примерки одежды</b>",
+          "виджет встраивается в веб-приложение через <b>&lt;script /&gt;</b>, настраивается и поддерживает несколько вариантов дизайна и функциональности",
+          "виджет управляется через <b>CustomEvent</b>",
+          "<b>стили виджета изолированы</b>",
+          "создана <b>масштабируемая архитектура</b> для настройки внешнего вида виджета под разных заказчиков",
+        ],
+        project1Stack: "React, TypeScript, Webpack",
+        project2: "HappyDesk",
+        project2Description: "Helpdesk-система для поддержки клиентов и сотрудников.",
+        project2Tasks: [
           "разработал раздел «Редактор статей базы знаний», внедрил и адаптировал TinyMCE под требования проекта, что ускорило и упростило работу со статьями",
           "написал <b>древовидный компонент с бесконечной вложенностью</b> для перемещения статей между разделами через Drag'n'drop на любой уровень",
           "разработал <b>отдельное React-приложение «База знаний»</b>, рассчитанное на вывод большого количества статей и разделов, настроил маршрутизацию по статьям и разделам",
@@ -175,7 +177,6 @@ skills и субагентов. Агенты берут на себя рутин
 
     whatDid: "Что делал",
     stack: "Стек",
-    link: "Ссылка",
   },
 
   en: {
@@ -264,13 +265,6 @@ take care of routine work, while I own architecture, code review and code qualit
       },
     ],
 
-    otherProjects: "- Other projects:",
-    dressieWidget:
-      "Widget for Dressie.ai: embeds into any web application via <script />, customizable, with several design and feature options",
-    visualProgramming: "Service for building web applications through visual programming (canvas + code generation)",
-    taskmanLib: "Library for running tasks in the browser with a given priority",
-    reactNativeApp: "React Native mobile app for a business: online map of objects, rentals and logistics",
-
     ownProduct: "Own product",
     vibeemStatus: "beta",
     vibeemDescription: "Interactive 3D spaces with lo-fi music for focus and rest",
@@ -307,9 +301,19 @@ take care of routine work, while I own architecture, code review and code qualit
       },
       {
         company: "ISS",
-        project1: "HappyDesk",
-        project1Description: "Helpdesk system for customer and employee support.",
+        project1: "Dressie.ai",
+        project1Description: "Online clothing try-on widget (B2B, B2C)",
         project1Tasks: [
+          "built a <b>web widget for AI-powered clothing try-on</b>",
+          "the widget embeds into a web application via <b>&lt;script /&gt;</b> and supports multiple design and feature configurations",
+          "the widget is controlled through <b>CustomEvent</b>",
+          "<b>the widget’s styles are isolated</b>",
+          "built a <b>scalable architecture</b> for tailoring the widget’s appearance to different clients",
+        ],
+        project1Stack: "React, TypeScript, Webpack",
+        project2: "HappyDesk",
+        project2Description: "Helpdesk system for customer and employee support.",
+        project2Tasks: [
           "built the knowledge base article editor and customized TinyMCE to meet project requirements, making work with articles faster and easier",
           "built a <b>tree component with unlimited nesting</b> for moving articles between sections via drag'n'drop to any level",
           "built a <b>standalone React Knowledge Base application</b> designed to display large numbers of articles and sections, and set up routing for both",
@@ -350,7 +354,6 @@ take care of routine work, while I own architecture, code review and code qualit
 
     whatDid: "What I did",
     stack: "Stack",
-    link: "Link",
   },
 };
 
